@@ -6,15 +6,14 @@
 
 cmake_minimum_required(VERSION 2.8)
 
-set(CMAKE_BUILD_TYPE Debug)
+SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O3") #add -g for debug
+SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3") #add -g for debug
+SET(CMAKE_CXX_LINK_EXECUTABLE "${CMAKE_CXX_LINK_EXECUTABLE} -lX11 -lXxf86vm")
 
+# Set the following to your own paths to each library
 SET(BULLET_PHYSICS_SOURCE_DIR "/home/mihai/Work/libs/bullet/trunk")
 SET(IRRLICHT_DIR "/home/mihai/Work/libs/irrlicht-1.8")
-
 SET(ORPHEUS_DIR "/home/mihai/Work/ORPHEUS/ORPHEUS")
-
-
-ADD_DEFINITIONS(-DdSINGLE)
 
 # This is the variable for Windows.  I use this to define the root of my directory structure.
 SET(GLUT_ROOT ${BULLET_PHYSICS_SOURCE_DIR}/Glut)

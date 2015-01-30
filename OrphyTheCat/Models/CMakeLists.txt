@@ -6,12 +6,11 @@
 
 cmake_minimum_required(VERSION 2.8)
 
-add_definitions(-DdDOUBLE)
+SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O3") #add -g for debug
+SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3") #add -g for debug
+SET(CMAKE_CXX_LINK_EXECUTABLE "${CMAKE_CXX_LINK_EXECUTABLE} -lX11 -lXxf86vm")
 
-set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O3 -g")
-set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3 -g")
-set (CMAKE_CXX_LINK_EXECUTABLE "${CMAKE_CXX_LINK_EXECUTABLE} -lX11 -lXxf86vm -lpthread")
-
+# Set the following to your own paths to each library
 SET(BULLET_PHYSICS_SOURCE_DIR "/home/mihai/Work/libs/bullet/trunk")
 SET(ORPHEUS_DIR "/home/mihai/Work/ORPHEUS/ORPHEUS")
 
