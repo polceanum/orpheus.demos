@@ -10,11 +10,6 @@ SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O3") #add -g for debug
 SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3") #add -g for debug
 SET(CMAKE_CXX_LINK_EXECUTABLE "${CMAKE_CXX_LINK_EXECUTABLE} -lX11 -lXxf86vm")
 
-# Set the following to your own paths to each library
-SET(BULLET_PHYSICS_SOURCE_DIR "/home/mihai/Work/libs/bullet/trunk")
-SET(IRRLICHT_DIR "/home/mihai/Work/libs/irrlicht-1.8")
-SET(ORPHEUS_DIR "/home/mihai/Work/ORPHEUS/ORPHEUS")
-
 # This is the variable for Windows.  I use this to define the root of my directory structure.
 SET(GLUT_ROOT ${BULLET_PHYSICS_SOURCE_DIR}/Glut)
 
@@ -27,8 +22,7 @@ INCLUDE_DIRECTORIES(
 	${BULLET_PHYSICS_SOURCE_DIR}/Demos/OpenGL
 	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletFileLoader
 	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletWorldImporter
-    ${IRRLICHT_DIR}/include
-    ${ORPHEUS_DIR}/include
+    ${ORPHEUS_INCLUDE}
 )
 
 LINK_DIRECTORIES(
@@ -36,8 +30,7 @@ LINK_DIRECTORIES(
 	${BULLET_PHYSICS_SOURCE_DIR}/Demos/OpenGL
 	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletFileLoader
 	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletWorldImporter
-    ${IRRLICHT_DIR}/lib/Linux
-    ${ORPHEUS_DIR}/../qtcreator-main-build
+    ${ORPHEUS_LIBS}
 )
 
 LINK_LIBRARIES(
