@@ -56,7 +56,7 @@ LINK_LIBRARIES(
 	boost_thread
     
     #-- IRRLICHT --#
-    Irrlicht
+    #Irrlicht
 )
 
 IF (WIN32)
