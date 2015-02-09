@@ -68,7 +68,7 @@ IF (WIN32)
         ./src/catController.cpp
         ./src/catchGoal.cpp
         
-        ./src/orphyRenderer.cpp
+        #./src/orphyRenderer.cpp
         ./src/bulletPerceptionVE_orphy2.cpp
         #####################################################
         
@@ -104,7 +104,7 @@ ELSE()
         ./src/catController.cpp
         ./src/catchGoal.cpp
         
-        ./src/orphyRenderer.cpp
+        #./src/orphyRenderer.cpp
         ./src/bulletPerceptionVE_orphy2.cpp
         #####################################################
         
