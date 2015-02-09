@@ -10,10 +10,6 @@ SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O3") #add -g for debug
 SET(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3") #add -g for debug
 SET(CMAKE_CXX_LINK_EXECUTABLE "${CMAKE_CXX_LINK_EXECUTABLE} -lX11 -lXxf86vm")
 
-# Set the following to your own paths to each library
-SET(BULLET_PHYSICS_SOURCE_DIR "/home/mihai/Work/libs/bullet/trunk")
-SET(ORPHEUS_DIR "/home/mihai/Work/ORPHEUS/ORPHEUS")
-
 # You shouldn't have to modify anything below this line 
 ########################################################
 
@@ -26,11 +22,11 @@ INCLUDE_DIRECTORIES(
 	${BULLET_PHYSICS_SOURCE_DIR}/Demos/OpenGL
 	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletFileLoader
 	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletWorldImporter
-    ${ORPHEUS_DIR}/include
+    ${ORPHEUS_INCLUDE}
 )
 
 LINK_DIRECTORIES(
-	${ORPHEUS_DIR}/../qtcreator-main-build
+	${ORPHEUS_LIBS}
 	${BULLET_PHYSICS_SOURCE_DIR}/src/.libs
 	${BULLET_PHYSICS_SOURCE_DIR}/Demos/OpenGL
 	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletFileLoader
