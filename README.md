@@ -1,4 +1,4 @@
-# Demos for the [ORPHEUS library](https://bitbucket.org/polceanum) #
+# Demos for the [ORPHEUS library](https://bitbucket.org/polceanum/orpheus) #
 
 Each demo has its own folder, but the Demos repository is now treated as a whole. Please find instructions below on how to compile all demos. **The build system does not use special environment variables or anything that might interfere with other software, other than installed dependencies**. More demos/tutorials will be added in due time.
 
