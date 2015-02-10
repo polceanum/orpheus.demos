@@ -77,7 +77,7 @@ cd ./libs/ORPHEUS
 mkdir build
 cd build
 cmake ..
-make
+make -j3
 cd ../../..
 
 ######################################################################################
@@ -89,19 +89,7 @@ echo "-------------------"
 cd ./libs/BulletPhysics/trunk
 ./autogen.sh
 ./configure
-make
-cd ../../..
-
-######################################################################################
-
-#Build Bullet
-echo "-------------------"
-echo "Compiling Bullet..."
-echo "-------------------"
-cd ./libs/BulletPhysics/trunk
-./autogen.sh
-./configure
-make
+make -j3
 cd ../../..
 
 ######################################################################################
