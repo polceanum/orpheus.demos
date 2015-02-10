@@ -20,8 +20,6 @@ INCLUDE_DIRECTORIES(
 	./Physics/include
 	${BULLET_PHYSICS_SOURCE_DIR}/src
 	${BULLET_PHYSICS_SOURCE_DIR}/Demos/OpenGL
-	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletFileLoader
-	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletWorldImporter
     ${ORPHEUS_INCLUDE}
 )
 
@@ -29,8 +27,6 @@ LINK_DIRECTORIES(
 	${ORPHEUS_LIBS}
 	${BULLET_PHYSICS_SOURCE_DIR}/src/.libs
 	${BULLET_PHYSICS_SOURCE_DIR}/Demos/OpenGL
-	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletFileLoader
-	${BULLET_PHYSICS_SOURCE_DIR}/Extras/Serialize/BulletWorldImporter
 )
 
 LINK_LIBRARIES(
@@ -39,8 +35,6 @@ LINK_LIBRARIES(
 	BulletDynamics
 	BulletSoftBody
 	BulletCollision
-	BulletWorldImporter
-	BulletFileLoader
 	LinearMath
 	
     #-- BOOST --#

@@ -42,8 +42,6 @@ LINK_LIBRARIES(
 	BulletDynamics
 	BulletSoftBody
 	BulletCollision
-	BulletWorldImporter
-	BulletFileLoader
 	LinearMath
 
     #-- OpenGL --#
