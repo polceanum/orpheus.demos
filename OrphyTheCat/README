@@ -4,33 +4,7 @@
 
 1) Build
 
-	1.1) Dependencies:
-	
-	* BulletPhysics :: http://bulletphysics.org/ :: Demo requires Bullet compiled with -fPIC flag, custom Bullet version available at: < https://drive.google.com/folderview?id=0Bw9dwqxfrUq2TTRqcmN2Wkh2SE0&usp=sharing >
-	
-	* Boost :: http://www.boost.org/
-	
-	* IrrLicht :: http://irrlicht.sourceforge.net/ :: For pretty graphics
-	
-	* ORPHEUS :: https://bitbucket.org/polceanum/orpheus
-	
-	1.2) How to build:
-	
-	* Download the -fPIC version of Bullet Physics (recommended), unzip and compile;
-	
-	* Install boost libraries (tested with v1.54);
-	
-	* Clone ORPHEUS repository, and follow build instructions in the readme.
-	
-	1.3) OrphyTheCat is composed of two parts: Environment and Models. Both need compilation.
-	
-	* Modify CMakeLists.txt in each folder to point to your own paths to ORPHEUS, Bullet and IrrLicht.
-	
-	* Use CMake to compile each part (using the CMakeLists.txt present in each folder)
-	
-	* The Models compilation will generate three dynamic library files: libCat.so, libBird.so and libBulletPhysics.so . These are the models used by ORPHEUS to evolve mental simulations.
-	
-	* In the build folder of the Environment, create links to the following files: libORPHEUS.so, libCat.so, libBird.so, libBulletPhysics.so and to the media folder (for pretty graphics)
+	* Please use the configure.sh and buildDemos.sh scripts in the repository root.
 
 2) Experiment
 
