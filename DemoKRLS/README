@@ -1,0 +1,14 @@
+######################################
+### KRLS learning demo for ORPHEUS ###
+######################################
+
+1) Build
+
+	* Please use the configure.sh and buildDemos.sh scripts in the repository root.
+
+2) Experiment
+
+	* Testing behaviour learning using the KRLS algorithm:
+		
+		Engel, Yaakov, Shie Mannor, and Ron Meir. "The kernel recursive least-squares algorithm."
+		in Signal Processing, IEEE Transactions on 52.8 (2004): 2275-2285.

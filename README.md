@@ -49,3 +49,14 @@ Results of this demo will appear in:
     In the 28th International Florida Artificial Intelligence Research Society Conference (FLAIRS'15), AAAI Press, 2015. 
 
 * * *
+
+### KRLS demo ###
+https://bitbucket.org/polceanum/orpheus.demos/src -> DemoKRLS
+
+DemoKRLS uses a simplified environment that resembles that in the OrphyTheCat demo. The goal for the cat is to learn to reenact the bird's trajectory, in its mental simulations.
+
+The algorithm used is the Kernel Recursive Least Squares by Yaakov Engel, using the dlib (http://dlib.net/) implementation. The aim of this example is to predict cyclical behaviour.
+
+Prediction error is outputted at the console. Best used with mental simulation visualisation interface (will be made public soon).
+
+* * *
